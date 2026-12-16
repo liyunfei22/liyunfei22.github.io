@@ -1,6 +1,6 @@
 ---
 title: "LangChain 从入门到掌握（04）：结构化输出——Pydantic、JSON Schema 与 response_format"
-pubDatetime: 2026-12-16T10:30:00+08:00
+pubDatetime: 2026-08-24T10:30:00+08:00
 description: "LangChain 系列第 4 篇：用 Pydantic、JSON Schema 和 response_format 让模型稳定输出结构化数据，对比两种实现策略。"
 tags: [LangChain]
 ---

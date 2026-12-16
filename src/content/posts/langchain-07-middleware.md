@@ -1,6 +1,6 @@
 ---
 title: "LangChain 从入门到掌握（07）：Middleware——Agent 中间件机制与执行流程控制"
-pubDatetime: 2026-12-16T11:00:00+08:00
+pubDatetime: 2026-09-14T11:00:00+08:00
 description: "LangChain 系列第 7 篇：Middleware 的生命周期、两类 Hooks 和组合机制，用它控制 Agent 的执行流程。"
 tags: [LangChain]
 ---

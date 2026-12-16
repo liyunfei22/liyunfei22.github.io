@@ -1,6 +1,6 @@
 ---
 title: "LangChain 进阶实践：流式输出、人工介入与运行控制"
-pubDatetime: 2026-12-16T11:10:00+08:00
+pubDatetime: 2026-09-21T11:10:00+08:00
 description: "LangChain 系列第 8 篇：流式输出与 SSE，HumanInTheLoopMiddleware 人工介入，以及 Interrupt 和 Resume 的暂停恢复机制。"
 tags: [LangChain]
 ---

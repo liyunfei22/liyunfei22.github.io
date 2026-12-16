@@ -1,6 +1,6 @@
 ---
 title: "LangChain 核心基础：模型、消息与 Prompt"
-pubDatetime: 2026-12-16T10:10:00+08:00
+pubDatetime: 2026-08-10T10:10:00+08:00
 description: "LangChain 系列第 2 篇：Models、Messages 和 Prompts 三个核心概念，以及连接它们的 Runnable 接口。"
 tags: [LangChain]
 ---

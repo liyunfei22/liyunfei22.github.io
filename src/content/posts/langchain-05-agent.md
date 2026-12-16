@@ -1,6 +1,6 @@
 ---
 title: "LangChain 从入门到掌握（05）：Agent——从模型调用到 Agent 执行"
-pubDatetime: 2026-12-16T10:40:00+08:00
+pubDatetime: 2026-08-31T10:40:00+08:00
 description: "LangChain 系列第 5 篇：从模型调用到 Agent 执行，理解 create_agent 的执行循环、消息历史，以及它和 LangGraph 的关系。"
 tags: [LangChain]
 ---

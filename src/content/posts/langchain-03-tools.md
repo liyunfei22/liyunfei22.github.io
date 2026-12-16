@@ -1,6 +1,6 @@
 ---
 title: "LangChain Tools：工具定义、注册与调用机制"
-pubDatetime: 2026-12-16T10:20:00+08:00
+pubDatetime: 2026-08-17T10:20:00+08:00
 description: "LangChain 系列第 3 篇：Tool 的定义与参数 Schema，模型如何选择和调用工具，并手动实现完整的工具调用流程。"
 tags: [LangChain]
 ---

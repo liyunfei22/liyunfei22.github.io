@@ -1,6 +1,6 @@
 ---
 title: "LangChain 入门：它是什么，解决了什么问题？"
-pubDatetime: 2026-12-16T10:00:00+08:00
+pubDatetime: 2026-08-03T10:00:00+08:00
 description: "LangChain 系列第 1 篇：它是什么，解决什么问题，1.x 的核心能力与架构，环境搭建和第一个程序。"
 tags: [LangChain]
 ---

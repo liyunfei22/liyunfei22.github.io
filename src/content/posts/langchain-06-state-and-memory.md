@@ -1,6 +1,6 @@
 ---
 title: "LangChain 从入门到掌握（06）：Agent 状态管理与上下文管理——State、Thread、Checkpointer 与 Memory"
-pubDatetime: 2026-12-16T10:50:00+08:00
+pubDatetime: 2026-09-07T10:50:00+08:00
 description: "LangChain 系列第 6 篇：State、Thread、Checkpointer 和 Memory，理清 Agent 的状态持久化、短期与长期记忆和上下文管理。"
 tags: [LangChain]
 ---
