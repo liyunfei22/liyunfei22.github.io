@@ -61,7 +61,7 @@ const homePath = getRelativeLocaleUrl(locale, "");
         >
           全部文章
         </LinkButton>{" "}
-        或者逛逛下面的源码学习项目。
+        或者逛逛下面的项目。
       </p>
       {
         socials.length > 0 && (
@@ -73,6 +73,71 @@ const homePath = getRelativeLocaleUrl(locale, "");
           </div>
         )
       }
+    </section>
+
+    <section id="projects" class="border-border border-b pt-12 pb-6">
+      <h2 class="text-2xl font-semibold tracking-wide">我的项目</h2>
+      <ul>
+        <li class="my-6">
+          <a
+            href="https://github.com/liyunfei22/fastapi-enterprise"
+            target="_blank"
+            rel="noopener noreferrer"
+            class:list={[
+              "text-accent inline-block text-lg font-medium",
+              "decoration-dashed underline-offset-4 hover:underline",
+            ]}
+          >
+            <h3>fastapi-enterprise</h3>
+          </a>
+          <p>
+            从 0 到 1 搭建的后台系统全栈模板，使用 Python 3.12、FastAPI、SQLAlchemy
+            Async、MySQL 和 Redis。
+          </p>
+        </li>
+        <li class="my-6">
+          <a
+            href="https://github.com/liyunfei22/nef"
+            target="_blank"
+            rel="noopener noreferrer"
+            class:list={[
+              "text-accent inline-block text-lg font-medium",
+              "decoration-dashed underline-offset-4 hover:underline",
+            ]}
+          >
+            <h3>nef</h3>
+          </a>
+          <p>用 JavaScript 开发的 Agent 平台。</p>
+        </li>
+        <li class="my-6">
+          <a
+            href="https://github.com/liyunfei22/nest-agent"
+            target="_blank"
+            rel="noopener noreferrer"
+            class:list={[
+              "text-accent inline-block text-lg font-medium",
+              "decoration-dashed underline-offset-4 hover:underline",
+            ]}
+          >
+            <h3>nest-agent</h3>
+          </a>
+          <p>NestJS 企业级后端模板。</p>
+        </li>
+        <li class="my-6">
+          <a
+            href="https://github.com/liyunfei22/agent-prod"
+            target="_blank"
+            rel="noopener noreferrer"
+            class:list={[
+              "text-accent inline-block text-lg font-medium",
+              "decoration-dashed underline-offset-4 hover:underline",
+            ]}
+          >
+            <h3>agent-prod</h3>
+          </a>
+          <p>用 Python 和 LangChain 开发的“知序”个人助手。</p>
+        </li>
+      </ul>
     </section>
 
     <section
