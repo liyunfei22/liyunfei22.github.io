@@ -61,7 +61,7 @@ const homePath = getRelativeLocaleUrl(locale, "");
         >
           全部文章
         </LinkButton>{" "}
-        或者从下面最新的开始读。
+        或者逛逛下面的源码学习项目。
       </p>
       {
         socials.length > 0 && (
@@ -73,6 +73,46 @@ const homePath = getRelativeLocaleUrl(locale, "");
           </div>
         )
       }
+    </section>
+
+    <section
+      id="source-learning"
+      class:list={[
+        "pt-12 pb-6",
+        { "border-border border-b": sortedPosts.length > 0 },
+      ]}
+    >
+      <h2 class="text-2xl font-semibold tracking-wide">源码学习</h2>
+      <ul>
+        <li class="my-6">
+          <a
+            href="https://liyunfei22.github.io/mini-react/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class:list={[
+              "text-accent inline-block text-lg font-medium",
+              "decoration-dashed underline-offset-4 hover:underline",
+            ]}
+          >
+            <h3>mini-react</h3>
+          </a>
+          <p>迷你 React 实现，用来学习 React 源码与核心原理。</p>
+        </li>
+        <li class="my-6">
+          <a
+            href="https://liyunfei22.github.io/mini-vue/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class:list={[
+              "text-accent inline-block text-lg font-medium",
+              "decoration-dashed underline-offset-4 hover:underline",
+            ]}
+          >
+            <h3>mini-vue</h3>
+          </a>
+          <p>迷你 Vue 实现，用来学习 Vue 源码与核心原理。</p>
+        </li>
+      </ul>
     </section>
 
     {
